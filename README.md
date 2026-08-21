@@ -1,5 +1,5 @@
 # Microsoft Learning Navigator 🚀
-*  **Website link:**https://sayzz-06.github.io/Microsoft-Learning-Navigator-Webpage/
+*  **Website link:** https://sayzz-06.github.io/Microsoft-Learning-Navigator-Webpage/
 Welcome to the Microsoft Learning Navigator! This is a conceptual front-end web project designed to help users explore curated learning paths, certifications, and AI-powered guidance for various tech domains.
 
 ##Features:
