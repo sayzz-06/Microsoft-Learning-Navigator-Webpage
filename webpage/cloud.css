@@ -1,0 +1,386 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+}
+a {
+    text-decoration: none;
+}
+body {
+    background-color: rgb(247, 250, 255);
+    color: rgb(18, 35, 74);
+}
+nav {
+    height: 64px;
+    width: 100%;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    align-items: center;
+    padding: 0 32px;
+    border-bottom: 1px solid rgb(229, 235, 244);
+    position: sticky;
+    top: 0;
+    z-index: 5;
+}
+nav img {
+    height: 38px;
+    width: 38px;
+    margin-right: 12px;
+}
+#name {
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    font-weight: bold;
+    margin-right: auto;
+    margin-left: 7px;
+}
+nav a {
+    color: rgb(38, 54, 84);
+    font-size: 15px;
+    padding: 10px 16px;
+    margin-left: 6px;
+}
+nav a:hover {
+    color: rgb(37, 99, 235);
+}
+#sign {
+    background-color: rgb(22, 112, 232);
+    color: rgb(255, 255, 255);
+    border-radius: 20px;
+    padding: 9px 20px;
+    margin-left: 18px;
+}
+main {
+    width: 100%;
+}
+.back {
+    display: block;
+    width: 90%;
+    margin: 25px auto 15px;
+    color: rgb(37, 99, 217);
+    font-size: 14px;
+}
+.hero {
+    width: 100%;
+    height: 225px;
+    padding: 38px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(110deg, rgb(238, 247, 255), rgb(229, 242, 255), rgb(223, 243, 250));
+}
+.hero-text {
+    max-width: 700px;
+}
+.hero-text h5 {
+    color: rgb(23, 105, 223);
+    letter-spacing: 2px;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+.hero-text h1 {
+    font-size: 43px;
+    margin-bottom: 6px;
+}
+.hero-text h2 {
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+.hero-text p {
+    color: rgb(88, 105, 133);
+    line-height: 1.5;
+}
+.hero-cloud {
+    font-size: 150px;
+    color: rgb(59, 146, 237);
+    margin-right: 100px;
+}
+.content {
+    width: 90%;
+    margin: auto;
+    padding: 30px 0 50px;
+}
+.journey {
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    padding: 18px 20px;
+    margin-bottom: 25px;
+}
+
+.journey h2 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+.journey p {
+    color: rgb(105, 120, 149);
+    font-size: 13px;
+}
+.step {
+    display: grid;
+    grid-template-columns: 45px 38px 1fr;
+    gap: 8px;
+    min-height: 125px;
+}
+.number {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background-color: rgb(240, 242, 246);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: rgb(100, 112, 137);
+}
+.status {
+    width: 29px;
+    height: 29px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.status-active {
+    background-color: rgb(23, 111, 228);
+    color: rgb(255, 255, 255);
+}
+
+.status-locked {
+    background-color: rgb(240, 242, 245);
+    color: rgb(102, 114, 138);
+}
+.status-completed {
+    background-color: rgb(50, 184, 108);
+    color: rgb(255, 255, 255);
+}
+.card {
+    border: 1px solid rgb(227, 233, 242);
+    border-radius: 14px;
+    padding: 16px 18px;
+    margin-bottom: 9px;
+}
+.card-active {
+    background-color: rgb(241, 247, 255);
+    border-color: rgb(159, 198, 250);
+}
+.card-locked {
+    background-color: rgb(245, 246, 248);
+}
+.card-completed {
+    background-color: rgb(245, 252, 247);
+    border-color: rgb(165, 220, 185);
+}
+.cardtop {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+.card h3 {
+    font-size: 15px;
+}
+
+.card p {
+    font-size: 12px;
+    color: rgb(108, 120, 144);
+    margin-top: 7px;
+    line-height: 1.5;
+}
+
+.tags {
+    display: flex;
+    gap: 7px;
+    margin-top: 8px;
+}
+
+.tags span {
+    background-color: rgb(233, 241, 255);
+    color: rgb(26, 93, 189);
+    border-radius: 20px;
+    padding: 4px 8px;
+    font-size: 10px;
+}
+.badge {
+    border-radius: 20px;
+    padding: 5px 10px;
+    font-size: 10px;
+}
+.badge-active {
+    background-color: rgb(220, 236, 255);
+    color: rgb(18, 99, 214);
+}
+.badge-locked {
+    background-color: rgb(229, 231, 235);
+    color: rgb(112, 121, 138);
+}
+
+.badge-completed {
+    background-color: rgb(223, 247, 233);
+    color: rgb(32, 150, 90);
+}
+
+.check {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 14px;
+    color: rgb(37, 99, 217);
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.check input {
+    width: 17px;
+    height: 17px;
+    cursor: pointer;
+    accent-color: rgb(22, 112, 232);
+}
+
+.check input:disabled {
+    cursor: not-allowed;
+}
+
+.card small {
+    display: block;
+    margin-top: 12px;
+    color: rgb(122, 132, 149);
+    font-size: 11px;
+}
+
+footer {
+    background-color: rgb(245, 247, 250);
+    padding-top: 35px;
+}
+
+.footer-main {
+    width: 90%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 40px;
+    padding-bottom: 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.footer-brand {
+    max-width: 350px;
+}
+
+.footer-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.footer-title img {
+    height: 32px;
+    width: 32px;
+}
+
+.footer-title span {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.footer-brand p {
+    color: rgb(85, 85, 85);
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.footer-description {
+    line-height: 1.5;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.footer-column h4 {
+    margin-bottom: 5px;
+    color: rgb(34, 34, 34);
+}
+
+.footer-column a {
+    color: rgb(102, 102, 102);
+    font-size: 14px;
+}
+
+.footer-column a:hover {
+    color: rgb(37, 99, 235);
+}
+
+.footer-bottom {
+    width: 90%;
+    margin: auto;
+    border-top: 1px solid rgb(221, 221, 221);
+    padding: 15px 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-bottom p {
+    color: rgb(119, 119, 119);
+    font-size: 13px;
+}
+
+@media (max-width: 768px) {
+    nav a {
+        display: none;
+    }
+
+    .hero {
+        height: auto;
+        padding: 40px 25px;
+    }
+
+    .hero-cloud {
+        display: none;
+    }
+
+    .content {
+        width: 92%;
+    }
+
+    .cardtop {
+        align-items: flex-start;
+        flex-direction: row;
+    }
+
+    .footer-main {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer-bottom {
+        flex-direction: row;
+        gap: 8px;
+    }
+}
+    .hero h2 {
+        font-size: 16px;
+    }
+    .step {
+        grid-template-columns: 35px 30px 1fr;
+        gap: 5px;
+    }
+    .number {
+        width: 32px;
+        height: 32px;
+        font-size: 12px;
+    }
+    .status {
+        width: 26px;
+        height: 26px;
+        font-size: 11px;
+    }
+    .footer-main {
+        grid-template-columns: 1fr;
+    }

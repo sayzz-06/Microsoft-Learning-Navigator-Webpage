@@ -1,0 +1,292 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+}
+a {
+    text-decoration: none;
+}
+body {
+    background-color: #ffffff;
+    color: rgb(18, 35, 74);
+}
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    width: 100%;
+}
+nav {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    background-color: #ffffff;
+    border-bottom: 1px solid rgb(240, 240, 240);
+    z-index: 100;
+}
+.nav-container {
+    height: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.nav-left {
+    display: flex;
+    align-items: center;
+}
+.nav-left img {
+    height: 28px;
+    width: 28px;
+    margin-right: 12px;
+}
+#name {
+    color: #000000;
+    font-size: 18px;
+    font-weight: 700;
+}
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+.nav-links a {
+    color: rgb(75, 85, 99);
+    font-size: 14px;
+    font-weight: 500;
+}
+.nav-links a:hover {
+    color: rgb(22, 112, 232);
+}
+#sign {
+    background-color: rgb(22, 112, 232);
+    color: white;
+    border-radius: 25px;
+    padding: 10px 24px;
+    font-weight: 600;
+    font-size: 14px;
+}
+#sign:hover {
+    background-color: rgb(15, 85, 185);
+}
+#first {
+    width: 100%;
+    background: linear-gradient(135deg, rgb(240, 248, 255) 0%, #ffffff 50%, rgb(255, 248, 230) 100%);
+    padding: 80px 0;
+}
+.hero-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-image: url('bg.png');
+    background-size: cover;
+    background-position: right center;
+    background-repeat: no-repeat;
+    border-radius: 20px; /* Optional: adds smooth corners if the image doesn't span full width */
+}
+.con1 {
+    width: 50%;
+}
+.hero-graphic-space {
+    width: 45%; 
+}
+.con1 h5 {
+    color: rgb(22, 112, 232);
+    letter-spacing: 2px;
+    font-size: 11px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+.hero-title {
+    font-size: 52px;
+    font-weight: 800;
+    line-height: 1.15;
+    margin-bottom: 20px;
+    color: #111;
+}
+.con1 h6 {
+    font-size: 18px;
+    font-weight: 400;
+    color: rgb(80, 95, 115);
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+.con1 button {
+    background-color: rgb(22, 112, 232);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 14px 32px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 15px;
+}
+.subtext {
+    font-size: 12px;
+    color: rgb(120, 130, 150);
+}
+.learn {
+    text-align: center;
+    padding: 70px 20px 40px;
+}
+.learn h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+    color: #111;
+}
+.learn h6 {
+    font-size: 16px;
+    font-weight: 400;
+    color: rgb(80, 95, 115);
+}
+.main {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-bottom: 80px;
+}
+.opbut {
+    color: inherit;
+    display: block;
+}
+.option {
+    padding: 30px 25px;
+    border-radius: 20px;
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    height: 100%;
+    min-height: 180px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.option:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+.icon-box {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    flex-shrink: 0;
+}
+.card-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    height: 100%;
+}
+.card-text h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+    color: #111;
+}
+.card-text p {
+    font-size: 13px;
+    color: rgb(75, 85, 99);
+    margin-bottom: 20px;
+    line-height: 1.4;
+}
+.arrow {
+    font-size: 20px;
+    color: rgb(80, 95, 115);
+    margin-top: 20px;
+}
+
+/* --- ADDED THEME COLORS HERE --- */
+.theme-cloud {
+    background-color: rgb(22, 112, 232);
+}
+.theme-cloud .icon-box {
+    color: rgb(22, 112, 232);
+}
+.theme-cloud .card-text h3, 
+.theme-cloud .card-text p, 
+.theme-cloud .arrow {
+    color: white;
+}
+
+.theme-ai {
+    background-color: rgb(112, 48, 242);
+}
+.theme-ai .icon-box {
+    color: rgb(112, 48, 242);
+}
+.theme-ai .card-text h3, 
+.theme-ai .card-text p, 
+.theme-ai .arrow {
+    color: white;
+}
+
+.theme-sec {
+    background-color: rgb(35, 75, 50);
+}
+.theme-sec .icon-box {
+    color: rgb(35, 75, 50);
+}
+.theme-sec .card-text h3, 
+.theme-sec .card-text p, 
+.theme-sec .arrow {
+    color: white;
+}
+.end-wrapper {
+    width: 100%;
+    border-top: 1px solid rgb(240, 240, 240);
+    padding: 40px 0;
+}
+.end {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.feature {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.feature img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+}
+.feat-text {
+    display: flex;
+    flex-direction: column;
+}
+.feat-text h5 {
+    font-size: 14px;
+    color: #111;
+    margin-bottom: 2px;
+}
+.feat-text p {
+    font-size: 12px;
+    color: rgb(100, 115, 135);
+}
+.very-bottom {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #fafbfc;
+}
+.tagline {
+    font-size: 12px;
+    color: rgb(160, 170, 185);
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+.powered {
+    color: rgb(80, 90, 100);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 13px;
+}
+.powered img {
+    height: 16px;
+    width: 16px;
+}
